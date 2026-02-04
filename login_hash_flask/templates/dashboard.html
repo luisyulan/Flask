@@ -1,10 +1,13 @@
 <!DOCTYPE html>
 <html>
 <body>
+
 <h2>Bienvenido {{ usuario }}</h2>
 
-<p>Login seguro con hash</p>
+<p>Has iniciado sesión correctamente.</p>
 
-<a href="/logout">Cerrar sesión</a>
+<a href="{{ url_for('logout') }}">Cerrar sesión</a>
+
 </body>
 </html>
+
