@@ -1,0 +1,8 @@
+CREATE DATABASE flask_login_hash;
+USE flask_login_hash;
+
+CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    usuario VARCHAR(50),
+    password VARCHAR(200)
+);
