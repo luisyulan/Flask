@@ -1,0 +1,16 @@
+<h2>Productos</h2>
+
+<form method="POST">
+    <input name="nombre" placeholder="Producto" required>
+    <input name="precio" placeholder="Precio" required>
+    <input name="stock" placeholder="Stock" required>
+    <button>Guardar</button>
+</form>
+
+<ul>
+{% for p in productos %}
+<li>{{ p.nombre }} - ${{ p.precio }} ({{ p.stock }})</li>
+{% endfor %}
+</ul>
+
+<a href="/">Volver</a>

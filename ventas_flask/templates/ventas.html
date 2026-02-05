@@ -1,0 +1,14 @@
+<h2>Registrar Venta</h2>
+
+<form method="POST">
+    <select name="producto">
+        {% for p in productos %}
+        <option value="{{ p.id }}">{{ p.nombre }}</option>
+        {% endfor %}
+    </select>
+
+    <input type="number" name="cantidad" placeholder="Cantidad" required>
+    <button>Vender</button>
+</form>
+
+<a href="/">Volver</a>
